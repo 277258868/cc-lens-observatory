@@ -1,13 +1,13 @@
 {
   "name": "cc-lens",
   "version": "0.3.3",
-  "description": "Claude Code Lens — visualize your usage, costs, and sessions from ~/.claude/",
-  "author": "Arindam Majumder <arindam@studio1hq.com> (https://github.com/Arindam200)",
+  "description": "Claude Code Lens Observatory - local Claude Code usage, cost, and session analytics.",
+  "author": "277258868 (https://github.com/277258868)",
   "license": "MIT",
-  "homepage": "https://github.com/Arindam200/cc-lens#readme",
+  "homepage": "https://github.com/277258868/cc-lens-observatory#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Arindam200/cc-lens.git"
+    "url": "https://github.com/277258868/cc-lens-observatory.git"
   },
   "keywords": [
     "claude",
@@ -15,7 +15,9 @@
     "anthropic",
     "dashboard",
     "analytics",
-    "cli"
+    "cli",
+    "local-first",
+    "observability"
   ],
   "engines": {
     "node": ">=18"

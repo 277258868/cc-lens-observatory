@@ -4,6 +4,8 @@
 
 Local analytics dashboard for Claude Code. No cloud, no telemetry, no API key, just your `~/.claude/` data, visualized.
 
+This repository is maintained as `cc-lens-observatory`, a personal observatory-oriented build of Claude Code Lens. It keeps the local-first workflow and focuses on making session history, costs, tools, projects, and memory easier to inspect.
+
 ```bash
 npx cc-lens
 ```
@@ -174,6 +176,12 @@ npm run lint
 - [Privacy](./docs/PRIVACY.md): what data is read, exported, or edited.
 - [Security](./docs/SECURITY.md): private vulnerability reporting and review checklist.
 
+## Repository Notes
+
+- Repository: [277258868/cc-lens-observatory](https://github.com/277258868/cc-lens-observatory)
+- Package metadata is maintained for this repository. If publishing to npm, choose a package name that does not conflict with the upstream `cc-lens` package.
+- This project uses the MIT license. Keep upstream attribution where applicable when carrying changes forward.
+
 ## Data Sources
 
 `cc-lens` reads local Claude Code files directly:
@@ -199,10 +207,11 @@ Claude Code stores token counts and model identifiers, not final billing totals.
 
 ## Star History
 
-<a href="https://www.star-history.com/?repos=Arindam200%2Fcc-lens&type=date&legend=top-left">
+<a href="https://www.star-history.com/?repos=277258868%2Fcc-lens-observatory&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Arindam200/cc-lens&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Arindam200/cc-lens&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Arindam200/cc-lens&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=277258868/cc-lens-observatory&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=277258868/cc-lens-observatory&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=277258868/cc-lens-observatory&type=date&legend=top-left" />
  </picture>
 </a>
+
