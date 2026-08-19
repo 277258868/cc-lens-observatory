@@ -20,7 +20,6 @@ import type { StatsCache, DailyActivity, DailyTokens } from '@/types/claude'
 import type { SessionWithFacet, ProjectSummary } from '@/types/claude'
 import { format, subDays } from 'date-fns'
 import { useTheme } from '@/components/theme-provider'
-import { cn } from '@/lib/utils'
 
 // ─── Types ────────────────────────────────────────────────────────────────────
 

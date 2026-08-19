@@ -25,10 +25,9 @@ export function TopBar({ title, subtitle, className }: TopBarProps) {
   const router = useRouter()
   const { setMobileOpen } = useSidebar()
   const [refreshing, setRefreshing] = useState(false)
-  const [now, setNow] = useState<string>('')
+  const [now, setNow] = useState(() => formatTimestamp(new Date()))
 
   useEffect(() => {
-    setNow(formatTimestamp(new Date()))
     const interval = window.setInterval(() => setNow(formatTimestamp(new Date())), 1000)
     return () => window.clearInterval(interval)
   }, [])
