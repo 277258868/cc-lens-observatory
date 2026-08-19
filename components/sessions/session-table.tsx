@@ -2,7 +2,6 @@
 
 import { useState, useMemo, useEffect, useRef } from 'react'
 import { useRouter } from 'next/navigation'
-import Link from 'next/link'
 import { SessionBadges } from './session-badges'
 import { Search, Zap, Bot, Plug } from 'lucide-react'
 import { formatCost, formatDuration, formatDate, projectDisplayName } from '@/lib/decode'
@@ -37,6 +36,23 @@ function SortHeader({
       )}
     >
       {label}{active ? (sortDir === 'desc' ? ' ↓' : ' ↑') : ''}
+    </button>
+  )
+}
+
+function FilterPill({ active, onToggle, icon, label }: { active: boolean; onToggle: () => void; icon: React.ReactNode; label: string }) {
+  return (
+    <button
+      onClick={onToggle}
+      className={cn(
+        'inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full text-[12px] font-medium transition-all duration-200 border',
+        active
+          ? 'bg-primary/10 border-primary/30 text-primary'
+          : 'bg-muted/40 border-border/50 text-muted-foreground hover:bg-muted hover:border-border hover:text-muted-foreground/80',
+      )}
+    >
+      {icon}
+      {label}
     </button>
   )
 }
@@ -129,21 +145,6 @@ export function SessionTable({ sessions }: Props) {
     setPage(1)
     setFocusedIdx(null)
   }
-
-  const FilterPill = ({ active, onToggle, icon, label }: { active: boolean; onToggle: () => void; icon: React.ReactNode; label: string }) => (
-    <button
-      onClick={onToggle}
-      className={cn(
-        'inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full text-[12px] font-medium transition-all duration-200 border',
-        active
-          ? 'bg-primary/10 border-primary/30 text-primary'
-          : 'bg-muted/40 border-border/50 text-muted-foreground hover:bg-muted hover:border-border hover:text-muted-foreground/80',
-      )}
-    >
-      {icon}
-      {label}
-    </button>
-  )
 
   return (
     <div className="space-y-4">
